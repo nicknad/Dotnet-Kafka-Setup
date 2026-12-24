@@ -1,7 +1,7 @@
 <Project>
     <ItemGroup>
         <PackageVersion Include="Confluent.Kafka" Version="2.16.0" />
-        <PackageVersion Include="Google.Protobuf" Version="3.37.0" />
+        <PackageVersion Include="Google.Protobuf" Version="3.37.1" />
         <PackageVersion Include="Grpc.Tools" Version="2.86.0" />
         <PackageVersion Include="Microsoft.Extensions.Hosting" Version="11.0.1" />
         <PackageVersion Include="Microsoft.Extensions.Hosting.Abstractions" Version="11.0.1" />
@@ -11,7 +11,7 @@
         <PackageVersion Include="OpenTelemetry.Exporter.Console" Version="1.22.0" />
         <PackageVersion Include="OpenTelemetry.Exporter.OpenTelemetryProtocol" Version="1.22.0" />
         <PackageVersion Include="OpenTelemetry.Extensions.Hosting" Version="1.22.0" />
-        <PackageVersion Include="RocksDB" Version="11.14.0.8969" />
+        <PackageVersion Include="RocksDB" Version="11.14.0.9882" />
         <PackageVersion Include="Serilog" Version="4.4.2" />
         <PackageVersion Include="Serilog.Extensions.Hosting" Version="11.0.1" />
         <PackageVersion Include="Serilog.Sinks.Console" Version="6.1.2" />
